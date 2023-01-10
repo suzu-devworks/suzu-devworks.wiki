@@ -1,4 +1,5 @@
-# Configuration macOS Ventura (13.1) for Apple silicon
+
+Configuration macOS Ventura (13.1) for Apple silicon
 
 ## 基本設定
 
