@@ -10,22 +10,6 @@ Configuration macOS Ventura (13.1) for Apple silicon
 - システム環境設定 > 一般 > 情報 > コンピューター名
 - システム環境設定 > 一般 > 共有 > ローカルホスト名
 
-### 「書類」とかフォルダ名を英字にする
-
-`.localized`は0バイトのファイルなので消しても問題なさそう。 
-
-```shell
-rm ~/Applications/.localized
-rm ~/Documents/.localized
-rm ~/Downloads/.localized
-rm ~/Desktop/.localized
-rm ~/Public/.localized
-rm ~/Pictures/.localized
-rm ~/Music/.localized
-rm ~/Movies/.localized
-rm ~/Library/.localized
-```
-
 ### Dock
 
 大きすぎるので小さくする
