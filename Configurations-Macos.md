@@ -31,10 +31,10 @@ Configuration macOS Ventura (13.1) for Apple silicon
 ### ロック画面
 
 - システム環境設定 > ロック画面　
- - 使用していない場合にはスクリーンセーバを開始： 3分後
- - バッテリー駆動時に使用していない場合はディスプレイをオフ： 5分後
- - 電源アダプター接続時に使用していない場合はディスプレイをオフ： 5分後
- - スクリーンセイバー開始後またはディスプレイがオフになったあとにパスワードを要求: 5秒後
+  - 使用していない場合にはスクリーンセーバを開始： 3分後
+  - バッテリー駆動時に使用していない場合はディスプレイをオフ： 5分後
+  - 電源アダプター接続時に使用していない場合はディスプレイをオフ： 5分後
+  - スクリーンセイバー開始後またはディスプレイがオフになったあとにパスワードを要求: 5秒後
 
 ## アプリケーション
 
@@ -73,6 +73,21 @@ Configuration macOS Ventura (13.1) for Apple silicon
 
 1. ネットからダウンロードしてインストール
    - https://keepassxc.org/
+
+### VSCode 
+
+1. ネットからダウンロードしてインストール
+   - https://code.visualstudio.com/download
+
+### Docker Desktop for macOS
+
+1. ネットからダウンロードしてインストール
+   - https://docs.docker.jp/desktop/mac/apple-silicon.html
+
+### Github Desktop
+
+1. ネットからダウンロードしてインストール
+   - https://desktop.github.com/
 
 ### Command Line Tools (CLT) for Xcode
 
