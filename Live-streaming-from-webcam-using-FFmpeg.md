@@ -1,4 +1,6 @@
-# FFmpeg で Web カメラをライブ配信する
+# Live streaming from webcam using FFmpeg
+
+FFmpeg で Web カメラをライブ配信します。
 
 事の発端は、pythonでカメラ入力してhttpで配信するプログラムを作ろうかなと思ったら、Docker Desktop for Mac では USB のパススルーはできないってこと。
 
